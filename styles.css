@@ -176,6 +176,8 @@ details[open] > summary .disclosure-icon { transform: rotate(45deg); }
 .project-item { min-width: 0; padding: 0 0 22px; border-bottom: 1px solid #bdccda; }
 .project-art { display: grid; place-items: center; height: 147px; margin-bottom: 22px; overflow: hidden; background: #e8eff7; border-radius: 3px; }
 .project-art svg { width: 100%; height: 100%; }
+.project-art-pickled { background: #064b3b; }
+.project-art-pickled img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .project-item h3 { margin-bottom: 9px; }
 .project-item > p { margin-bottom: 12px; color: var(--muted); font-size: .85rem; }
 .project-item details p { margin: 4px 0 14px; color: var(--muted); font-size: .84rem; }
