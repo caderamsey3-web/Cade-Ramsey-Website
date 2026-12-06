@@ -421,3 +421,46 @@ details[open] > summary .disclosure-icon { transform: rotate(45deg); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Shared layout for the three Interests sections. */
+.interests-page .interest-feature { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 30px 65px; align-items: center; padding: 39px 0 48px; border-top: 1px solid var(--line); scroll-margin-top: 100px; }
+.interests-page .interest-feature:first-of-type { padding-top: 0; border-top: 0; }
+.interest-story { min-width: 0; }
+.interest-story h2 { margin-bottom: 20px; }
+.interest-story > p:not(.eyebrow) { max-width: 590px; margin-bottom: 21px; color: var(--muted); font-size: .94rem; }
+.interest-links { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.interest-links .text-link { max-width: 100%; font-size: .81rem; }
+.interest-media { width: min(100%, 380px); min-width: 0; margin: 0; justify-self: end; scroll-margin-top: 100px; }
+.interest-frame { position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 3px; background: var(--blue); }
+.interest-frame img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.interest-frame-contain { background: #064b3b; }
+.interest-frame-contain img { object-fit: contain; }
+.interest-frame-history img { object-position: center 35%; }
+.interest-media figcaption { padding-top: 10px; color: var(--muted); font-size: .73rem; }
+.interest-details { grid-column: 1 / -1; min-width: 0; border-block: 1px solid var(--line); scroll-margin-top: 100px; }
+.interest-details > summary { min-height: 54px; }
+.interest-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 8px 0 24px; }
+.interest-facts-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.interest-facts > div { min-width: 0; }
+.interest-facts > div + div { padding-left: 24px; border-left: 1px solid var(--line); }
+.interest-facts dt { color: var(--ink); font-size: .82rem; font-weight: 650; }
+.interest-facts dd { margin: 8px 0 0; }
+.interest-facts dd p { margin: 0; color: var(--muted); font-size: .84rem; line-height: 1.8; }
+.interest-facts .fact-value { display: block; color: var(--ink); font-size: 1.15rem; font-weight: 550; font-variant-numeric: tabular-nums; line-height: 1.4; }
+.interest-facts .fact-note { display: block; margin-top: 6px; color: var(--muted); font-size: .72rem; }
+.interests-page .page-crosslink { margin-top: 0; }
+#website-project { scroll-margin-top: 100px; }
+@media (max-width: 1000px) {
+  .interests-page .interest-feature { gap: 28px 38px; }
+}
+@media (max-width: 800px) {
+  .interests-page .interest-feature { gap: 28px 30px; }
+}
+@media (max-width: 620px) {
+  .interests-page .interest-feature { grid-template-columns: 1fr; gap: 24px; padding: 30px 0 35px; }
+  .interest-story h2 { font-size: 2rem; }
+  .interest-story > p:not(.eyebrow) { font-size: .9rem; }
+  .interest-media { justify-self: center; }
+  .interest-facts, .interest-facts-two { grid-template-columns: 1fr; gap: 18px; }
+  .interest-facts > div + div { padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+}
