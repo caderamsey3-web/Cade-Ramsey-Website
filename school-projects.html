@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fb">
-  <meta name="description" content="School projects from Cade Ramsey’s coursework. Project details are coming soon.">
+  <meta name="description" content="Explore Cade Ramsey’s school projects, including a BYU parking pricing analysis using student survey data, demand modeling, and Excel.">
   <title>School Projects | Cade Ramsey</title>
-  <link rel="stylesheet" href="styles.css?v=contact-emails">
+  <link rel="stylesheet" href="styles.css?v=parking-project">
   <script src="site.js?v=back-to-top" defer></script>
 </head>
 <body id="top">
@@ -26,25 +26,36 @@
     </div>
   </header>
   <main class="wrap page-main" id="main-content">
-    <div class="page-intro"><p class="eyebrow">From the classroom</p><h1>School projects.</h1><p class="lead">I’m putting together a collection of projects from my coursework. More details coming soon.</p></div>
+    <div class="page-intro"><p class="eyebrow">From the classroom</p><h1>School projects.</h1><p class="lead">Applying what I’m learning to real questions through research, data analysis, and practical recommendations.</p></div>
     <section aria-labelledby="school-gallery-title">
       <div class="section-heading"><h2 id="school-gallery-title">Project gallery.</h2></div>
       <div class="project-list school-project-grid">
-        <!-- Future project 1: replace the title, summary, and graphic with the supplied project content. -->
-        <article class="project-item school-project-card" id="school-project-1" aria-labelledby="school-project-1-title">
-          <div class="project-art" aria-hidden="true">
-            <svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <text x="36" y="88" fill="#7892ac" font-family="Georgia, serif" font-size="38">01</text>
-              <rect x="112" y="24" width="132" height="100" rx="6" fill="#fff" stroke="#c1d1e1"/>
-              <rect x="126" y="39" width="54" height="5" rx="2" fill="#a5bcd1"/>
-              <path d="M126 57h102m-102 13h102m-102 13h74" stroke="#d5e0ea" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="231" cy="109" r="15" fill="#f5dfcf"/>
-              <path d="M224 109h14m-7-7v14" stroke="#b35322" stroke-width="1.7" stroke-linecap="round"/>
+        <article class="project-item school-project-card school-project-published" id="byu-parking-pricing" aria-labelledby="byu-parking-pricing-title">
+          <div class="project-art parking-project-preview" aria-hidden="true">
+            <svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg">
+              <rect width="480" height="240" fill="#edf2f8"/>
+              <rect x="39" y="42" width="126" height="147" rx="8" fill="#173b63"/>
+              <text x="102" y="147" fill="#fff" font-family="Arial, sans-serif" font-size="102" font-weight="700" text-anchor="middle">P</text>
+              <rect x="194" y="42" width="247" height="147" rx="8" fill="#fff" stroke="#c1d1e1"/>
+              <path d="M221 66v99h194" fill="none" stroke="#9fb7ce" stroke-width="2"/>
+              <path d="M231 82c52 9 103 42 169 71" fill="none" stroke="#b35322" stroke-width="4" stroke-linecap="round"/>
+              <path d="M335 65v100" stroke="#7298b8" stroke-width="3" stroke-dasharray="6 6"/>
+              <circle cx="335" cy="121" r="6" fill="#173b63"/>
+              <path d="M40 212h400" stroke="#c1d1e1" stroke-width="2" stroke-dasharray="15 12"/>
             </svg>
           </div>
-          <span class="school-project-status">Coming soon</span>
-          <h3 id="school-project-1-title">Project 01</h3>
-          <p>A project overview and supporting materials will be added here.</p>
+          <span class="school-project-status">STRAT 402 · Team project · December 2026</span>
+          <h3 id="byu-parking-pricing-title">BYU parking pricing analysis.</h3>
+          <p>How could BYU price Y-lot permits to better balance parking demand with available spaces? Our team combined student survey responses, public parking data, and Excel demand modeling to evaluate a practical alternative to building more stalls.</p>
+          <p><strong>Our recommendation:</strong> A $75 semester permit, alongside continued free transit options and a review of permit sales after one semester.</p>
+          <details>
+            <summary><span>Approach &amp; findings</span><svg class="disclosure-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg></summary>
+            <p><strong>Research:</strong> Surveyed 61 students, including 16 drivers or carpoolers, to estimate willingness to pay. Compared the resulting demand curves with student parking capacity, historical pricing, and permit prices at other Utah universities.</p>
+            <p><strong>Analysis:</strong> Modeled permit demand and revenue at different prices, then tested how the recommendation changed when fewer registered vehicles were assumed to need a permit.</p>
+            <p><strong>Recommendation:</strong> Proposed increasing the study’s $60 baseline price to $75 per semester, retaining free UTA, UVX, and Ryde options, and adjusting the price after observing actual sales.</p>
+            <p><strong>Study limits:</strong> The survey was small and not random, and registered vehicles served as a proxy for unavailable permit-sales data. These are modeled estimates rather than results from an implemented policy.</p>
+          </details>
+          <p class="parking-project-skills">Excel · Survey research · Supply &amp; demand · Sensitivity analysis</p>
         </article>
         <!-- Future project 2: replace the title, summary, and graphic with the supplied project content. -->
         <article class="project-item school-project-card" id="school-project-2" aria-labelledby="school-project-2-title">
